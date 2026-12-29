@@ -4,7 +4,7 @@
 - 元・駱天驤（飛卿、藏齋遺老）『類編長安志』（全10巻、元貞2年〈1296〉成書）の原文・現代日本語訳・解説を制作する。
 - 宋敏求『長安志』の分類改編・増補版。坊・宮殿・寺観に加え、金・元の沿革と巻十「石刻」の碑刻情報を持つ。
 - 作成方針は `AGENTS.md`、設計は `DESIGN.md`、段階タスクは `TASKS.md` を参照。
-- 公開予定URL: https://aki-asahi.com/hobby/史書/類編長安志/index.html （公開は所有者指示後）
+- 公開URL: https://aki-asahi.com/hobby/史書/類編長安志/index.html （Issue #3 の公開指示により公開済み）
 - 唐長安ミクロGIS（`../長安志/map/index.html`）と史書ポータル（`../史書.html`）へのリンクを予定。
 
 ## 現在の状態
@@ -16,10 +16,10 @@
 | フォルダ | 内容 |
 |---|---|
 | `原文/` | 原文の生データ・整形原文・取得メタ・校注メモ・比較データ。 |
-| `和訳/` | 和訳本文と `和訳/index.html`（Phase 2 予定）。現在は `.gitkeep` のみ。 |
-| `解説/` | 解説カード・人物/地名/用語一覧（Phase 1〜2 予定）。現在は `.gitkeep` のみ。 |
-| `scripts/` | 取得・整形・解析・検証スクリプト。 |
-| `assets/` | ページ用 CSS・OGP 等（Phase 2 予定）。現在は `.gitkeep` のみ。 |
+| `和訳/` | 和訳本文・統合和訳JSON・公開ページ `和訳/index.html`（単一HTML）。 |
+| `解説/` | 抽出・GIS対応表10ファイルと `解説カード.json`（24枚）。 |
+| `scripts/` | 取得・整形・解析・検証・ページ生成・OGP生成・FTP（--dry-run対応）スクリプト。 |
+| `assets/` | ページ用 CSS（page.css・custom.css）と OGP画像（ogp.png）。 |
 
 ### 原文/ のファイル
 | ファイル | 内容 |
@@ -38,6 +38,11 @@ python scripts/validate_phase0.py   # Phase 0 検証（エラー0で終了コー
 python scripts/split_lines.py       # T1-1 行対応表 → 原文/行対応表.json/.csv・行分割統計.json
 python scripts/merge_translation.py # 和訳/訳文/*.json → 和訳/類編長安志_和訳.json/.txt/.md・訳文統計.json
 python scripts/validate_phase1.py   # Phase 1 検証（全巻完了・エラー0で終了コード0）
+python scripts/build_cards.py       # 解説カード → 解説/解説カード.json（24枚）
+python scripts/build_page.py        # 和訳/index.html 生成（単一HTML・CSS/JS内蔵）
+python scripts/build_ogp.py         # assets/ogp.png（1200x630）生成
+python scripts/validate.py          # Phase 2 総合検証（エラー0で終了コード0）
+python scripts/ftp_upload_ruibian.py --dry-run  # FTPアップロード予行（接続しない）
 ```
 
 ### Phase 1 のファイル
@@ -118,6 +123,22 @@ python scripts/validate_phase1.py   # Phase 1 検証（全巻完了・エラー0
   - 卷九 84 件: 対応 4（龍堂・長生殿・曲江・杏園）・未収録 80。
   - 卷十 128 件: 全て未収録（石刻・碑帖はGISの対象外）。
 - 抽出は全巻完了（968 項目）。
+
+
+## Phase 2 進捗（Issue #3・実装・公開済み）
+- 公開ページ: `和訳/index.html`（単一HTML、CSS/JS内蔵、全2,131行＝翻訳対象2,083行＋対象外48行）。
+  - 左ペイン: 原文1行＝和訳1行、行クリックで原文・校注137件を表示、行アンカー `#L0001`〜`#L2131`。
+  - 翻訳対象外48行（目録・證題41・州県図ラベル2・巻末題記5）は原文保持のみをバッジで明示。
+  - 表示区別: `〔原文ママ〕`（.mama-note）／OCR補読 `〔　〕`（.ocr-supp）／訳者補足 `（　）`（.tr-gloss）／校注（.note-line）。
+  - 巻切替（表示巻セレクト・前後ボタン）、条見出し24件の目次と移動、文字サイズ調整、表示モード切替（本文のみ・左右分割・解説のみ）、ポータルへのパンくず。
+  - 各巻見出し行・条見出し行に唐長安ミクロGISへの導線ボタン（GIS対応95ボタン）。
+- 解説カード: `解説/解説カード.json` 24枚（巻別11・概要3・『長安志』との関係1・地理GIS2・変遷1・人物1・用語地名3・出典校注2）。
+  - 抽出968項目とGIS対応893件（本表788＋坊105）を根拠に、対応161（本表85＋坊76）・推定同定9・未収録723（本表694＋坊29）を集計。
+  - 推定同定は「要確認」と明記し、各巻カードからGISの対応・推定項目へリンクする。
+  - 出典カードに識典古籍OCR（CADAL02086789・暫定底本・底本未確定）、黄永年点校本（標準底本・未使用）、利用条件未確認、CC BY-SA 4.0、AI翻訳を含む旨を明記。
+- T2-3: OGP/Twitter/canonical/`meta name="license"`/noscript、`assets/ogp.png`（1200x630）、`LICENSE`。
+- T2-4: `scripts/validate.py`（行対応・原文照合・確定値・表示件数・旧数値なし・公開範囲・FTPホワイトリスト）、`scripts/ftp_upload_ruibian.py`（宛先 `/public_html/hobby/史書/類編長安志`、ホワイトリスト index.html・assets/ogp.png、`--dry-run` 対応）。Issue #3 の公開指示により commit/push・FTPアップロード済み。
+- TASKS.md の T2-1〜T2-4 はチェック済み。公開URL・FTPの詳細は Issue #3 の公開報告を参照。
 
 ## 出典・底本情報
 - 原典: 元・駱天驤『類編長安志』十巻（元貞2年〈1296〉序。薛延年校正）。

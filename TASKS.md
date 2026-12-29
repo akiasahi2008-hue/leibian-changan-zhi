@@ -1,4 +1,4 @@
-# TASKS.md — 『類編長安志』和訳・解説ページ
+﻿# TASKS.md — 『類編長安志』和訳・解説ページ
 
 ## Phase 0（構成・原文）
 - [x] T0-1. フォルダ構成・README・.gitignore 作成、git初期化とリモート設定、指示ファイルの初回commit/push
@@ -10,10 +10,10 @@
 - [x] T1-3. 坊・宮殿・寺観・人物・用語の抽出（一覧化、唐長安ミクロGIS既存施設との対応表）
 
 ## Phase 2（ページ実装）
-- [ ] T2-1. 和訳/index.html 実装（左和訳・行クリック原文・右解説・目次・文字サイズ）
-- [ ] T2-2. 解説カード作成（概要・『長安志』との関係・地理・変遷・人物・用語・出典）
-- [ ] T2-3. OGP/canonical/noscript/LICENSE・GIS/ポータルリンク
-- [ ] T2-4. validate.py と FTPスクリプト（dry-runまで）
+- [x] T2-1. 和訳/index.html 実装（左和訳・行クリック原文・右解説・目次・文字サイズ）
+- [x] T2-2. 解説カード作成（概要・『長安志』との関係・地理・変遷・人物・用語・出典）
+- [x] T2-3. OGP/canonical/noscript/LICENSE・GIS/ポータルリンク
+- [x] T2-4. validate.py と FTPスクリプト（dry-runまで）
 
 ## Phase 3（公開・連携）
 - [ ] T3-1. Muse監査→修正→FTP公開・commit/push（所有者指示後）
