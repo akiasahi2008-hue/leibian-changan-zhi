@@ -1,0 +1,935 @@
+{
+  "title": "類編長安志 人物・地名・施設・用語抽出（巻首・巻一）",
+  "scope": "巻首・卷之一の訳了行（L0001-L0103）に基づく暫定一覧。抽出は巻単位で追加する。",
+  "total": 85,
+  "items": [
+    {
+      "id": "E001",
+      "category": "人物",
+      "name": "駱天驤",
+      "reading": "らく てんじょう",
+      "description": "元の京兆路儒學教授。藏齋遺老。『類編長安志』の纂編者。元貞2年（1296）に成る。",
+      "refs": [
+        "L0004",
+        "L0052"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E002",
+      "category": "人物",
+      "name": "宋敏求",
+      "reading": "そう びんきゅう",
+      "description": "北宋の学者。『長安志』二十巻を編む。類編はこれを分類改編した。",
+      "refs": [
+        "L0003"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E003",
+      "category": "人物",
+      "name": "李善",
+      "reading": "り ぜん",
+      "description": "唐の学者。『文選』注で知られる。",
+      "refs": [
+        "L0002"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E004",
+      "category": "人物",
+      "name": "漢高祖",
+      "reading": "かん こうそ",
+      "description": "漢の初代皇帝。關中・長安に都した。",
+      "refs": [
+        "L0002",
+        "L0053"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E005",
+      "category": "人物",
+      "name": "婁敬",
+      "reading": "ろう けい",
+      "description": "漢初の臣。高祖に關中建都を説き、劉氏の姓を賜り奉春君となる。",
+      "refs": [
+        "L0053",
+        "L0065"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E006",
+      "category": "人物",
+      "name": "張良",
+      "reading": "ちょう りょう",
+      "description": "留侯。高祖に關中建都を説く。",
+      "refs": [
+        "L0066"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E007",
+      "category": "人物",
+      "name": "王莽",
+      "reading": "おう もう",
+      "description": "前漢を簒奪した新の皇帝。",
+      "refs": [
+        "L0054"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E008",
+      "category": "人物",
+      "name": "光武",
+      "reading": "こう ぶ",
+      "description": "後漢の初代皇帝（光武帝）。洛陽に都す。",
+      "refs": [
+        "L0054"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E009",
+      "category": "人物",
+      "name": "趙廣漢",
+      "reading": "ちょう こうかん",
+      "description": "前漢の京兆尹。鉤距の術に長けた能吏。字は子都。",
+      "refs": [
+        "L0067",
+        "L0068"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E010",
+      "category": "人物",
+      "name": "張敞",
+      "reading": "ちょう しょう",
+      "description": "前漢の京兆尹。眉を画く故事（張京兆の眉憮）で知られる。字は子高。",
+      "refs": [
+        "L0068",
+        "L0069"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E011",
+      "category": "人物",
+      "name": "王駿",
+      "reading": "おう しゅん",
+      "description": "前漢の京兆尹。京師に「前有趙張、後有三王」と称された。",
+      "refs": [
+        "L0069"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E012",
+      "category": "人物",
+      "name": "延篤",
+      "reading": "えん とく",
+      "description": "後漢の京兆尹。「前有張趙、後有邊延」と称された。",
+      "refs": [
+        "L0069"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E013",
+      "category": "人物",
+      "name": "鄭渾",
+      "reading": "てい こん",
+      "description": "魏の京兆尹。百姓を安んじ盗賊を息まらせた。",
+      "refs": [
+        "L0069"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E014",
+      "category": "人物",
+      "name": "李勉",
+      "reading": "り べん",
+      "description": "唐の京兆尹。大曆2年に就任。宦官魚朝恩に屈しなかった。",
+      "refs": [
+        "L0072"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E015",
+      "category": "人物",
+      "name": "魚朝恩",
+      "reading": "ぎょ ちょうおん",
+      "description": "唐の宦官。觀軍容使・知國子監事。",
+      "refs": [
+        "L0072"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E016",
+      "category": "人物",
+      "name": "吳湊",
+      "reading": "ご そう",
+      "description": "唐の京兆尹。貞元14年に就任。",
+      "refs": [
+        "L0073"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E017",
+      "category": "人物",
+      "name": "韓皋",
+      "reading": "かん こう",
+      "description": "唐の京兆尹。吳湊の前任。",
+      "refs": [
+        "L0073"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E018",
+      "category": "人物",
+      "name": "許孟容",
+      "reading": "きょ もうよう",
+      "description": "唐の京兆尹。元和4年に就任。神策軍吏李昱を法に従って捕縛した。",
+      "refs": [
+        "L0074"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E019",
+      "category": "人物",
+      "name": "韓愈",
+      "reading": "かん ゆ",
+      "description": "唐の文人。長慶3年に京兆尹兼御史大夫となる。",
+      "refs": [
+        "L0074"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E020",
+      "category": "人物",
+      "name": "柳仲郢",
+      "reading": "りゅう ちゅうえい",
+      "description": "唐の京兆尹・河南尹。「輦轂の下、彈壓を先と為す」と述べた。",
+      "refs": [
+        "L0075"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E021",
+      "category": "人物",
+      "name": "韋澳",
+      "reading": "い おう",
+      "description": "唐の京兆尹。大中10年に就任。府舍を造営。",
+      "refs": [
+        "L0076"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E022",
+      "category": "人物",
+      "name": "楊雄",
+      "reading": "よう ゆう",
+      "description": "前漢の文人。『雍州箴』を作った。",
+      "refs": [
+        "L0063"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E023",
+      "category": "人物",
+      "name": "摯虞",
+      "reading": "し ぐ",
+      "description": "西晉の文人。『雍州詩』を作った。",
+      "refs": [
+        "L0062"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E024",
+      "category": "人物",
+      "name": "杜篤",
+      "reading": "と とく",
+      "description": "後漢の文人。『論都賦』を作った。",
+      "refs": [
+        "L0066"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E025",
+      "category": "人物",
+      "name": "源乾曜",
+      "reading": "げん けんよう",
+      "description": "唐の京兆尹。政は寬簡であった。",
+      "refs": [
+        "L0071"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E026",
+      "category": "人物",
+      "name": "黎幹",
+      "reading": "れい かん",
+      "description": "唐の京兆尹。嚴肅をもって治めた。",
+      "refs": [
+        "L0071",
+        "L0072"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E027",
+      "category": "人物",
+      "name": "陸逞",
+      "reading": "りく てい",
+      "description": "後周の京兆尹。原文は「陸遥」に作る。",
+      "refs": [
+        "L0070"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E028",
+      "category": "人物",
+      "name": "李信",
+      "reading": "り しん",
+      "description": "唐の長安尉。韋澳の命で京兆府舍の造営を主事した。",
+      "refs": [
+        "L0076"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E029",
+      "category": "地名",
+      "name": "長安",
+      "reading": "ちょうあん",
+      "description": "本書の対象地。古くは鄉聚の名。漢・唐の都。",
+      "refs": [
+        "L0002",
+        "L0053"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E030",
+      "category": "地名",
+      "name": "雍州",
+      "reading": "ようしゅう",
+      "description": "禹貢の九州の一。關中の地。",
+      "refs": [
+        "L0053",
+        "L0055"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E031",
+      "category": "地名",
+      "name": "關中",
+      "reading": "かんちゅう",
+      "description": "函谷關以西の地。秦川ともいう。",
+      "refs": [
+        "L0053",
+        "L0055"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E032",
+      "category": "地名",
+      "name": "京兆府",
+      "reading": "けいちょうふ",
+      "description": "唐・宋・金の京兆府。",
+      "refs": [
+        "L0084",
+        "L0103"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E033",
+      "category": "地名",
+      "name": "咸陽",
+      "reading": "かんよう",
+      "description": "秦の都。渭水北岸。",
+      "refs": [
+        "L0053",
+        "L0096"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E034",
+      "category": "地名",
+      "name": "華州",
+      "reading": "かしゅう",
+      "description": "唐の州。管五縣。",
+      "refs": [
+        "L0091"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E035",
+      "category": "地名",
+      "name": "同州",
+      "reading": "どうしゅう",
+      "description": "唐・金の州。管五縣。",
+      "refs": [
+        "L0089"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E036",
+      "category": "地名",
+      "name": "商州",
+      "reading": "しょうしゅう",
+      "description": "唐・金の州。管四縣。",
+      "refs": [
+        "L0092"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E037",
+      "category": "地名",
+      "name": "耀州",
+      "reading": "ようしゅう",
+      "description": "唐・宋・金の州。管五縣。",
+      "refs": [
+        "L0093"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E038",
+      "category": "地名",
+      "name": "乾州",
+      "reading": "けんしゅう",
+      "description": "唐・金の州。奉天・武功・醴泉・永壽・好畤を管す。",
+      "refs": [
+        "L0093"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E039",
+      "category": "地名",
+      "name": "恒州",
+      "reading": "こうしゅう",
+      "description": "金の州。盩厔・終南を管す。",
+      "refs": [
+        "L0094"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E040",
+      "category": "地名",
+      "name": "安西路",
+      "reading": "あんせいろ",
+      "description": "元の安西路總管府。至元14年に京兆府を改めて置く。",
+      "refs": [
+        "L0089"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E041",
+      "category": "地名",
+      "name": "鳳翔府",
+      "reading": "ほうしょうふ",
+      "description": "關中の府。盩厔を属す。",
+      "refs": [
+        "L0087"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E042",
+      "category": "地名",
+      "name": "藍田縣",
+      "reading": "らんでんけん",
+      "description": "秦の舊縣。美玉を出す。",
+      "refs": [
+        "L0099"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E043",
+      "category": "地名",
+      "name": "咸寧縣",
+      "reading": "かんねいけん",
+      "description": "本は漢の萬年縣。天寶7年に改称。",
+      "refs": [
+        "L0095"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E044",
+      "category": "地名",
+      "name": "長安縣",
+      "reading": "ちょうあんけん",
+      "description": "漢の舊縣。隋開皇3年に大興城に遷る。",
+      "refs": [
+        "L0096"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E045",
+      "category": "地名",
+      "name": "臨潼縣",
+      "reading": "りんどうけん",
+      "description": "驪戎の故地。唐の會昌縣。",
+      "refs": [
+        "L0097"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E046",
+      "category": "地名",
+      "name": "興平縣",
+      "reading": "こうへいけん",
+      "description": "周の大丘。秦の廢丘。漢の槐里。",
+      "refs": [
+        "L0098"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E047",
+      "category": "地名",
+      "name": "鄠縣",
+      "reading": "こけん",
+      "description": "夏の扈國。秦の鄠縣。漢は右扶風に属す。",
+      "refs": [
+        "L0099"
+      ],
+      "gis": null
+    },
+    {
+      "id": "E048",
+      "category": "施設",
+      "name": "阿房宮",
+      "reading": "あぼうきゅう",
+      "description": "秦の朝宮。項羽の咸陽屠城で焼失。",
+      "refs": [
+        "L0003"
+      ]
+    },
+    {
+      "id": "E049",
+      "category": "施設",
+      "name": "未央宮",
+      "reading": "びおうきゅう",
+      "description": "漢の宮殿。長安城西南。",
+      "refs": [
+        "L0003"
+      ]
+    },
+    {
+      "id": "E050",
+      "category": "施設",
+      "name": "長樂宮",
+      "reading": "ちょうらくきゅう",
+      "description": "漢の宮殿。長安城東南。",
+      "refs": [
+        "L0003"
+      ]
+    },
+    {
+      "id": "E051",
+      "category": "施設",
+      "name": "太極殿（太極宮）",
+      "reading": "たいきょくでん",
+      "description": "唐の西内（太極宮）。",
+      "refs": [
+        "L0003"
+      ]
+    },
+    {
+      "id": "E052",
+      "category": "施設",
+      "name": "含元殿",
+      "reading": "がんげんでん",
+      "description": "唐の大明宮（東内）の正殿。",
+      "refs": [
+        "L0003"
+      ]
+    },
+    {
+      "id": "E053",
+      "category": "施設",
+      "name": "興慶宮",
+      "reading": "こうけいきゅう",
+      "description": "唐の南内。",
+      "refs": [
+        "L0003"
+      ]
+    },
+    {
+      "id": "E054",
+      "category": "施設",
+      "name": "魚藻宮",
+      "reading": "ぎょそうきゅう",
+      "description": "唐の離宮。",
+      "refs": [
+        "L0003"
+      ]
+    },
+    {
+      "id": "E055",
+      "category": "施設",
+      "name": "國子監",
+      "reading": "こくしかん",
+      "description": "唐の中央官学の官署。魚朝恩が知國子監事たりし所。",
+      "refs": [
+        "L0072"
+      ]
+    },
+    {
+      "id": "E056",
+      "category": "施設",
+      "name": "太學",
+      "reading": "たいがく",
+      "description": "國子監内の学。原文の文脈では唐の太學。",
+      "refs": [
+        "L0072"
+      ]
+    },
+    {
+      "id": "E057",
+      "category": "施設",
+      "name": "曲江",
+      "reading": "きょくこう",
+      "description": "唐長安城南東の名勝。孔戢が雨を禱った地。",
+      "refs": [
+        "L0074"
+      ]
+    },
+    {
+      "id": "E058",
+      "category": "用語",
+      "name": "三輔",
+      "reading": "さんぽ",
+      "description": "京兆尹・左馮翊・右扶風。京師を輔ける三官。",
+      "refs": [
+        "L0053",
+        "L0054"
+      ]
+    },
+    {
+      "id": "E059",
+      "category": "用語",
+      "name": "京兆尹",
+      "reading": "けいちょういん",
+      "description": "京師の長官。漢の武帝太初元年に内史を改めて置く。",
+      "refs": [
+        "L0067"
+      ]
+    },
+    {
+      "id": "E060",
+      "category": "用語",
+      "name": "左馮翊",
+      "reading": "さほうよく",
+      "description": "三輔の一。",
+      "refs": [
+        "L0054",
+        "L0079"
+      ]
+    },
+    {
+      "id": "E061",
+      "category": "用語",
+      "name": "右扶風",
+      "reading": "ゆうふう",
+      "description": "三輔の一。",
+      "refs": [
+        "L0054",
+        "L0079"
+      ]
+    },
+    {
+      "id": "E062",
+      "category": "用語",
+      "name": "内史",
+      "reading": "ないし",
+      "description": "秦・漢初の京師長官。",
+      "refs": [
+        "L0053",
+        "L0079"
+      ]
+    },
+    {
+      "id": "E063",
+      "category": "用語",
+      "name": "三秦",
+      "reading": "さんしん",
+      "description": "項羽が關中を三分して封じた雍・塞・翟の三王。",
+      "refs": [
+        "L0053"
+      ]
+    },
+    {
+      "id": "E064",
+      "category": "用語",
+      "name": "王畿",
+      "reading": "おうき",
+      "description": "王都周辺の地。",
+      "refs": [
+        "L0053",
+        "L0055"
+      ]
+    },
+    {
+      "id": "E065",
+      "category": "用語",
+      "name": "分野",
+      "reading": "ぶんや",
+      "description": "天の星宿と地上の地域の対応。",
+      "refs": [
+        "L0054"
+      ]
+    },
+    {
+      "id": "E066",
+      "category": "用語",
+      "name": "四至",
+      "reading": "しし",
+      "description": "管轄地の東西南北の境界・里程。",
+      "refs": [
+        "L0078"
+      ]
+    },
+    {
+      "id": "E067",
+      "category": "用語",
+      "name": "管治郡縣",
+      "reading": "かんちぐんけん",
+      "description": "管轄する郡・県。巻一の分類の一。",
+      "refs": [
+        "L0078"
+      ]
+    },
+    {
+      "id": "E068",
+      "category": "用語",
+      "name": "新説",
+      "reading": "しんせつ",
+      "description": "駱天驤自身の按語・増補。",
+      "refs": [
+        "L0088",
+        "L0089"
+      ]
+    },
+    {
+      "id": "E069",
+      "category": "用語",
+      "name": "地理叢編",
+      "reading": "ちりそうへん",
+      "description": "類編が州の沿革に引く書。",
+      "refs": [
+        "L0089",
+        "L0091"
+      ]
+    },
+    {
+      "id": "E070",
+      "category": "用語",
+      "name": "土貢",
+      "reading": "どこう",
+      "description": "地方から朝廷に納める産物。",
+      "refs": [
+        "L0058"
+      ]
+    },
+    {
+      "id": "E071",
+      "category": "書名",
+      "name": "尚書禹貢",
+      "reading": "しょうしょうこう",
+      "description": "『尚書』禹貢篇。雍州の地理・貢賦を記す。",
+      "refs": [
+        "L0055",
+        "L0062"
+      ]
+    },
+    {
+      "id": "E072",
+      "category": "書名",
+      "name": "周禮",
+      "reading": "しゅうらい",
+      "description": "『周禮』職方氏など。九州・職貢を記す。",
+      "refs": [
+        "L0057",
+        "L0064"
+      ]
+    },
+    {
+      "id": "E073",
+      "category": "書名",
+      "name": "漢書地理志",
+      "reading": "かんしょちりし",
+      "description": "『漢書』地理志。州郡・戸口を記す。",
+      "refs": [
+        "L0055",
+        "L0058"
+      ]
+    },
+    {
+      "id": "E074",
+      "category": "書名",
+      "name": "三輔黄圖",
+      "reading": "さんぽこうず",
+      "description": "漢代三輔の宮殿・池苑を記す地理書。",
+      "refs": [
+        "L0055"
+      ]
+    },
+    {
+      "id": "E075",
+      "category": "書名",
+      "name": "西都賦",
+      "reading": "せいとふ",
+      "description": "後漢・班固（孟堅）の賦。長安を詠う。",
+      "refs": [
+        "L0055",
+        "L0058"
+      ]
+    },
+    {
+      "id": "E076",
+      "category": "書名",
+      "name": "西京賦",
+      "reading": "せいきょうふ",
+      "description": "後漢・張衡（平子）の賦。長安を詠う。",
+      "refs": [
+        "L0056"
+      ]
+    },
+    {
+      "id": "E077",
+      "category": "書名",
+      "name": "通典",
+      "reading": "つうてん",
+      "description": "唐・杜佑の制度通史。",
+      "refs": [
+        "L0067"
+      ]
+    },
+    {
+      "id": "E078",
+      "category": "書名",
+      "name": "隋書地理志",
+      "reading": "ずいしょちりし",
+      "description": "『隋書』地理志。風俗を記す。",
+      "refs": [
+        "L0060"
+      ]
+    },
+    {
+      "id": "E079",
+      "category": "書名",
+      "name": "春秋公羊傳",
+      "reading": "しゅんじゅうくようでん",
+      "description": "『春秋』公羊伝。京師を「天子の居所」と説く。",
+      "refs": [
+        "L0064"
+      ]
+    },
+    {
+      "id": "E080",
+      "category": "書名",
+      "name": "帝王世紀",
+      "reading": "ていおうせいき",
+      "description": "西晉・皇甫謐の古史。",
+      "refs": [
+        "L0064"
+      ]
+    },
+    {
+      "id": "E081",
+      "category": "書名",
+      "name": "史記",
+      "reading": "しき",
+      "description": "司馬遷の史書。婁敬・張良の建都論など。",
+      "refs": [
+        "L0064",
+        "L0065"
+      ]
+    },
+    {
+      "id": "E082",
+      "category": "書名",
+      "name": "長安志",
+      "reading": "ちょうあんし",
+      "description": "北宋・宋敏求の長安志。類編の主たる典拠。",
+      "refs": [
+        "L0003",
+        "L0099"
+      ]
+    },
+    {
+      "id": "E083",
+      "category": "書名",
+      "name": "三秦記",
+      "reading": "さんしんき",
+      "description": "秦地の地理・故事を記す書。",
+      "refs": [
+        "L0097"
+      ]
+    },
+    {
+      "id": "E084",
+      "category": "書名",
+      "name": "三輔決錄",
+      "reading": "さんぽけつろく",
+      "description": "漢代三輔の人物・故事を記す書。",
+      "refs": [
+        "L0055"
+      ]
+    },
+    {
+      "id": "E085",
+      "category": "書名",
+      "name": "過秦論",
+      "reading": "かしんろん",
+      "description": "賈誼の政論。原文は「賈誼過秦」。",
+      "refs": [
+        "L0055"
+      ]
+    }
+  ],
+  "counts": {
+    "人物": 28,
+    "地名": 19,
+    "施設": 10,
+    "用語": 13,
+    "書名": 15
+  }
+}
