@@ -1,0 +1,233 @@
+{
+  "description": "『類編長安志』（識典古籍OCR暫定テキスト）と宋敏求『長安志』（../長安志/原文/巻1〜20.txt）の機械的比較",
+  "sources": {
+    "leibian": "原文/類編長安志.txt（見出し行を除く本文）",
+    "changanzhi": "../長安志/原文/巻1.txt〜巻20.txt（親フォルダ・読み取りのみ）"
+  },
+  "normalization": "漢字（CJK統合漢字・拡張A/B〜）のみを抽出。句読点・空白・括弧・ラテン文字等は除去。",
+  "totals": {
+    "changanzhi_han_chars": 108887,
+    "leibian_han_chars": 107262,
+    "exact_ngram_both_directions": {
+      "6": {
+        "leibian_in_changanzhi": {
+          "hits": 20808,
+          "total": 107257,
+          "rate_percent": 19.4
+        },
+        "changanzhi_in_leibian": {
+          "hits": 21758,
+          "total": 108882,
+          "rate_percent": 19.98
+        }
+      },
+      "8": {
+        "leibian_in_changanzhi": {
+          "hits": 15373,
+          "total": 107255,
+          "rate_percent": 14.33
+        },
+        "changanzhi_in_leibian": {
+          "hits": 15504,
+          "total": 108880,
+          "rate_percent": 14.24
+        }
+      },
+      "10": {
+        "leibian_in_changanzhi": {
+          "hits": 11677,
+          "total": 107253,
+          "rate_percent": 10.89
+        },
+        "changanzhi_in_leibian": {
+          "hits": 11716,
+          "total": 108878,
+          "rate_percent": 10.76
+        }
+      }
+    },
+    "fuzzy_4gram_clause_leibian_vs_changanzhi": {
+      "matched_chars": 30293,
+      "total_chars": 101562,
+      "rate_percent": 29.83
+    },
+    "exact_8gram_leibian_vs_changanzhi": {
+      "hits": 15373,
+      "total": 107185,
+      "rate_percent": 14.34
+    }
+  },
+  "per_volume": [
+    {
+      "title": "類編長安志卷首",
+      "han_chars": 1840,
+      "exact_8gram": {
+        "hits": 9,
+        "total": 1833,
+        "rate_percent": 0.49
+      },
+      "fuzzy_4gram_clause": {
+        "matched_chars": 18,
+        "total_chars": 1821,
+        "rate_percent": 0.99
+      }
+    },
+    {
+      "title": "類編長安志卷之一",
+      "han_chars": 15891,
+      "exact_8gram": {
+        "hits": 3046,
+        "total": 15884,
+        "rate_percent": 19.18
+      },
+      "fuzzy_4gram_clause": {
+        "matched_chars": 5706,
+        "total_chars": 15379,
+        "rate_percent": 37.1
+      }
+    },
+    {
+      "title": "類編長安志卷之二",
+      "han_chars": 11846,
+      "exact_8gram": {
+        "hits": 1416,
+        "total": 11839,
+        "rate_percent": 11.96
+      },
+      "fuzzy_4gram_clause": {
+        "matched_chars": 3344,
+        "total_chars": 11378,
+        "rate_percent": 29.39
+      }
+    },
+    {
+      "title": "類編長安志卷之三",
+      "han_chars": 10272,
+      "exact_8gram": {
+        "hits": 1401,
+        "total": 10265,
+        "rate_percent": 13.65
+      },
+      "fuzzy_4gram_clause": {
+        "matched_chars": 2571,
+        "total_chars": 9962,
+        "rate_percent": 25.81
+      }
+    },
+    {
+      "title": "類編長安志卷之四",
+      "han_chars": 7388,
+      "exact_8gram": {
+        "hits": 1251,
+        "total": 7381,
+        "rate_percent": 16.95
+      },
+      "fuzzy_4gram_clause": {
+        "matched_chars": 2573,
+        "total_chars": 6794,
+        "rate_percent": 37.87
+      }
+    },
+    {
+      "title": "類編長安志卷之五",
+      "han_chars": 10957,
+      "exact_8gram": {
+        "hits": 1776,
+        "total": 10950,
+        "rate_percent": 16.22
+      },
+      "fuzzy_4gram_clause": {
+        "matched_chars": 3348,
+        "total_chars": 10228,
+        "rate_percent": 32.73
+      }
+    },
+    {
+      "title": "類編長安志卷之六",
+      "han_chars": 9894,
+      "exact_8gram": {
+        "hits": 2761,
+        "total": 9887,
+        "rate_percent": 27.93
+      },
+      "fuzzy_4gram_clause": {
+        "matched_chars": 5095,
+        "total_chars": 9204,
+        "rate_percent": 55.36
+      }
+    },
+    {
+      "title": "類編長安志卷之七",
+      "han_chars": 9644,
+      "exact_8gram": {
+        "hits": 1730,
+        "total": 9637,
+        "rate_percent": 17.95
+      },
+      "fuzzy_4gram_clause": {
+        "matched_chars": 3584,
+        "total_chars": 8888,
+        "rate_percent": 40.32
+      }
+    },
+    {
+      "title": "類編長安志卷之八",
+      "han_chars": 11325,
+      "exact_8gram": {
+        "hits": 1915,
+        "total": 11318,
+        "rate_percent": 16.92
+      },
+      "fuzzy_4gram_clause": {
+        "matched_chars": 3890,
+        "total_chars": 10568,
+        "rate_percent": 36.81
+      }
+    },
+    {
+      "title": "類編長安志卷之九",
+      "han_chars": 9604,
+      "exact_8gram": {
+        "hits": 65,
+        "total": 9597,
+        "rate_percent": 0.68
+      },
+      "fuzzy_4gram_clause": {
+        "matched_chars": 164,
+        "total_chars": 9048,
+        "rate_percent": 1.81
+      }
+    },
+    {
+      "title": "類編長安志卷之十",
+      "han_chars": 8601,
+      "exact_8gram": {
+        "hits": 3,
+        "total": 8594,
+        "rate_percent": 0.03
+      },
+      "fuzzy_4gram_clause": {
+        "matched_chars": 0,
+        "total_chars": 8292,
+        "rate_percent": 0.0
+      }
+    }
+  ],
+  "markers_in_leibian_text": {
+    "新説曰": 86,
+    "駱氏新説": 1,
+    "長安志": 65,
+    "至元": 23,
+    "元貞": 4,
+    "大德": 4,
+    "中統": 4,
+    "大元": 37,
+    "皇元": 3
+  },
+  "caveats": [
+    "OCR誤字・脱文、長安志側の表記ゆれにより重複率は過小評価になりうる。",
+    "『長安志』には類編が引く他書（三輔黄図・両京新記など）と共通する記事もあり、一致＝長安志由来と即断できない。",
+    "節の分割は句読点依存のため、OCRで句読点が乱れた箇所は過小評価になる。",
+    "増補の識別は『新説曰』など明示マーカー以外は機械的に不可能。全訳範囲の判断材料として使う。"
+  ]
+}
