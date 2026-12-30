@@ -3,7 +3,7 @@
 T2-4: 類編長安志 和訳・解説ページの総合検証スクリプト。
 
 検証項目:
-  1. Phase 1 の確定値: 全2,131行・翻訳対象2,083行・対象外48行・訳文169,234字・校注137件・
+  1. Phase 1 の確定値: 全2,131行・翻訳対象2,083行・対象外48行・訳文237,918字・校注137件・
      抽出968項目・GIS対応893件。行分割の再結合で 原文/類編長安志.txt と一致。
   2. 生成物の整合: 和訳/index.html が現在の入力データから scripts/build_page.py で再生成した内容と一致。
   3. 表示行の照合: index.html の t-row 2,131行（翻訳対象2,083＋対象外48）が原文・和訳と1対1に一致。
@@ -63,23 +63,23 @@ def main() -> int:
     GIS_MATCH = 161
     GIS_INFER = 9
     GIS_NONE = 723
-    TRANS_CHARS = 169234
+    TRANS_CHARS = 237918
     VOLUME_COUNT = 11
     SECTION_COUNT = 24
     CARD_COUNT = 24
     KIND_COUNTS = Counter({"h2": 11, "meta": 9, "prose": 2063, "toc": 41, "map": 2, "end": 5})
     PER_VOLUME = [
-        ("卷首", 9, 7, 7, 2828, 18),
-        ("卷之一", 94, 53, 53, 15467, 12),
-        ("卷之二", 125, 125, 125, 20035, 42),
-        ("卷之三", 109, 109, 109, 17595, 23),
-        ("卷之四", 221, 220, 220, 12837, 27),
-        ("卷之五", 243, 242, 242, 18215, 9),
-        ("卷之六", 332, 331, 331, 16161, 6),
-        ("卷之七", 384, 384, 384, 15957, 0),
-        ("卷之八", 305, 304, 304, 19841, 0),
-        ("卷之九", 199, 198, 198, 17100, 0),
-        ("卷之十", 110, 110, 110, 13198, 0),
+        ("卷首", 9, 7, 7, 3706, 18),
+        ("卷之一", 94, 53, 53, 19981, 12),
+        ("卷之二", 125, 125, 125, 26860, 42),
+        ("卷之三", 109, 109, 109, 24095, 23),
+        ("卷之四", 221, 220, 220, 18047, 27),
+        ("卷之五", 243, 242, 242, 25828, 9),
+        ("卷之六", 332, 331, 331, 22843, 6),
+        ("卷之七", 384, 384, 384, 22394, 0),
+        ("卷之八", 305, 304, 304, 28254, 0),
+        ("卷之九", 199, 198, 198, 27353, 0),
+        ("卷之十", 110, 110, 110, 18557, 0),
     ]
 
     # ------------------------------------------------------------------
@@ -349,7 +349,7 @@ def main() -> int:
     # 6. T2-3 メタ情報
     # ------------------------------------------------------------------
     check("<title>類編長安志 和訳・解説" in html_text, "title が不正")
-    check('<meta name="description"' in html_text and "2,083行" in html_text and "169,234字" in html_text, "description の確定値がない")
+    check('<meta name="description"' in html_text and "2,083行" in html_text and f"{TRANS_CHARS:,}字" in html_text, "description の確定値がない")
     check('<link rel="canonical" href="https://aki-asahi.com/hobby/史書/類編長安志/index.html">' in html_text, "canonical が不正")
     check('<meta property="og:image" content="https://aki-asahi.com/hobby/史書/類編長安志/assets/ogp.png">' in html_text, "og:image が不正")
     check('<meta name="twitter:card" content="summary_large_image">' in html_text, "twitter:card が無い")
@@ -389,9 +389,9 @@ def main() -> int:
             check(old not in text, f"[旧数値] {name}: 旧表記が残る: {old}")
     for old in ("進行中", "未着手", "1,973", "1,775", "1,471", "1,087"):
         check(old not in readme, f"[旧数値] README.md: 旧表記が残る: {old}")
-    for needle in ("2,083", "169,234", "968", "893", "137"):
+    for needle in ("2,083", f"{TRANS_CHARS:,}", "968", "893", "137"):
         check(needle in readme, f"README に確定値 {needle} の記載がない")
-    check("2,131" in html_text and "2,083" in html_text and "169,234" in html_text, "HTMLに確定値がない")
+    check("2,131" in html_text and "2,083" in html_text and f"{TRANS_CHARS:,}" in html_text, "HTMLに確定値がない")
     check("校注137件" in html_text or "校注137" in html_text or "校注 137" in html_text, "HTMLに校注137件の表記がない")
     check("抽出968項目" in html_text, "HTMLに抽出968項目の表記がない")
     check("GIS対応893件" in html_text, "HTMLにGIS対応893件の表記がない")

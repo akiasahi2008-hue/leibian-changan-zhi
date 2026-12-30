@@ -410,7 +410,7 @@ def build_cards(data: dict) -> dict:
     })
     cards.append({
         "id": "ov-02", "category": "overview", "badge": "規模",
-        "title": "構成と規模：全2,131行・翻訳対象2,083行・訳文169,234字・校注137件",
+        "title": f'構成と規模：全2,131行・翻訳対象2,083行・訳文{st["translation_chars"]:,}字・校注137件',
         "body_html": (
             f'<p><span class="ev-badge ev-source">確定値</span> 原文全{line_count:,}行（巻見出し11行＋本文2,120行）。'
             f'うち翻訳対象{st["total_translated_lines"]:,}行（見出し11・巻頭題記9・散文2,063）を原文1行＝和訳1行で訳し、'
